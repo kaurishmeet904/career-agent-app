@@ -204,7 +204,9 @@ def jobs_table(df):
 
 
 # ---------------- Database ----------------
-conn = sqlite3.connect("jobs.db", check_same_thread=False)
+if "db_conn" not in st.session_state:
+    st.session_state.db_conn = sqlite3.connect(":memory:", check_same_thread=False)
+conn = st.session_state.db_conn
 conn.executescript(
     """
 CREATE TABLE IF NOT EXISTS jobs(id INTEGER PRIMARY KEY AUTOINCREMENT, company TEXT, role TEXT, status TEXT);
