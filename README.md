@@ -6,6 +6,8 @@ An all-in-one AI career companion for students and freshers. Built as an MCA min
 
 ![Dashboard](dashboard.png)
 
+![Application Tracker](tracker.png)
+
 ## Features
 - **AI Chat:** ask career questions and get short, practical advice
 - **Resume Builder:** 3 templates (Modern, Classic, ATS-Friendly) with a resume optimizer and ATS score
